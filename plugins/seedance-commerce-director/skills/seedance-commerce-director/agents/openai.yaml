@@ -1,0 +1,10 @@
+interface:
+  display_name: "Seedance 带货导演"
+  short_description: "生成参考图、爆款文案与双段Seedance分镜提示词"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/logo.svg"
+  brand_color: "#FF5A36"
+  default_prompt: "使用 $seedance-commerce-director 为我的产品制作30秒AI带货视频方案。"
+
+policy:
+  allow_implicit_invocation: true

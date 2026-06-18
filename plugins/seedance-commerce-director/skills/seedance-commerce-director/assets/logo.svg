@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240">
+  <rect width="720" height="240" rx="30" fill="#1A1916"/>
+  <rect x="38" y="38" width="164" height="164" rx="18" fill="#E8FF3F"/>
+  <path d="M72 82h96v18H72zm0 34h68v18H72zm0 34h84v18H72z" fill="#1A1916"/>
+  <path d="M178 24l10 20 20 10-20 10-10 20-10-20-20-10 20-10z" fill="#FF5A36"/>
+  <text x="238" y="112" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="48" font-weight="700">Seedance</text>
+  <text x="238" y="165" fill="#E8FF3F" font-family="Arial, sans-serif" font-size="34" font-weight="700">带货导演</text>
+</svg>
